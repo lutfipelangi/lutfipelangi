@@ -19,7 +19,7 @@ Currently working on developing its digital presence and building a website to s
 ### Online Media Portal
 Exploring the development of a multi-author publishing platform where journalists can independently log in, write articles, and upload images.
 
-### Music Tech
+### Music - Tech
 As a music producer, I'm also interested in building music-related digital products, including interactive audio players, beat stores, and other creative music platforms.
 
 ---
