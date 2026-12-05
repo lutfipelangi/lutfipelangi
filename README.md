@@ -14,8 +14,10 @@ As a music producer, I'm also interested in building music-related digital produ
 ## Tech Stack
 
 **Frontend & Development**
+- Rust
 - Astro
 - JavaScript
+- TypeScript
 - Next.js
 - React
 - Python
@@ -30,6 +32,7 @@ As a music producer, I'm also interested in building music-related digital produ
 **Infrastructure & Deployment**
 - Cloudflare
 - Vercel
+- Netlify
 - Linux
 
 **Tools & Workflow**
