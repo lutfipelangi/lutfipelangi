@@ -1,16 +1,3 @@
-#  Hi, I'm MASPEL
-
-### Founder · Developer · Designer · Producer
-
-I'm an entrepreneur, creative thinker, and technology enthusiast who enjoys building things across business, music, and digital technology.
-
-My journey combines business experience, music production, and web development. I enjoy turning ideas into practical solutions, exploring new technologies, and continuously learning along the way.
-
-I don't always write every line of code from scratch. Instead, I focus on understanding system architecture, planning solutions, and using AI-assisted tools to help build and execute projects more effectively.
-
----
-
-## What I'm Building
 
 ###  Kios Pelangi
 A printing and creative business specializing in wedding invitations, printing services, and wedding souvenirs. 
