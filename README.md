@@ -45,23 +45,7 @@ As a music producer, I'm also interested in building music-related digital produ
 
 ---
 
-##  How I Work with AI
 
-I use AI to explore ideas, understand technical problems, review implementations, and speed up development.
-
-However, I believe understanding *why* something works is just as important as getting it to work.
-
----
-
-##  My Philosophy
-
-I'm a business owner who enjoys technology, a music producer who loves creativity, and a developer who is still learning every day.
-
-I don't claim to know everything. There is always something new to explore, something to improve, and something worth building.
-
-I believe meaningful progress comes from curiosity, consistency, and the willingness to learn from mistakes.
-
-**Still learning. Still building. Still creating.**
 
 ---
 
