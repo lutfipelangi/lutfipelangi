@@ -41,6 +41,7 @@ As a music producer, I'm also interested in building music-related digital produ
 - Cline
 - OpenCode
 - Hermes Agent
+- Wordpress
 - Cubase
 - FL Studio 
 - CorelDraw
