@@ -36,10 +36,13 @@ As a music producer, I'm also interested in building music-related digital produ
 - Linux
 
 **Tools & Workflow**
+- Opencode
+- Antigravity
 - Git & GitHub
 - VS Code
 - Cline
 - OpenCode
+- Deepsek Harness
 - Hermes Agent
 - Wordpress
 - Cubase
