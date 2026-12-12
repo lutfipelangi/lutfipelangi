@@ -1,4 +1,30 @@
+# Hi, I'm Lutfi Pelangi 
 
+**Independent Developer · Creator of Kiosy**
+
+I'm an independent developer from Indonesia, building software and exploring AI technology.
+
+##  My Main Project
+
+### Kiosy — AI Assistant for Everyone
+
+Kiosy is an AI assistant designed to help people work, think, and collaborate with AI agents.
+
+-  Multi-agent AI workspace
+-  Desktop application
+-  AI-powered productivity
+-  Building toward cross-platform access
+
+**Official Project:** Kiosy  
+**Releases:** https://github.com/lutfipelangi/kiosy-releases
+
+## 🛠️ Technologies
+
+JavaScript · TypeScript · Rust · Python · Astro · Electron · Linux
+
+## 🇮🇩 About Me
+
+Independent developer from Indonesia, building useful technology through independent research, experimentation, and development.
 ###  Kios Pelangi
 A printing and creative business specializing in wedding invitations, printing services, and wedding souvenirs. 
 Currently working on developing its digital presence and building a website to support business growth.
