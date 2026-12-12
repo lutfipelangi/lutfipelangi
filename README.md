@@ -17,7 +17,7 @@ Kiosy is an AI assistant designed to help people work, think, and collaborate wi
 **Official Project:** Kiosy  
 **Releases:** https://github.com/lutfipelangi/kiosy-releases
 
-## 🛠️ Technologies
+##  Technologies
 
 JavaScript · TypeScript · Rust · Python · Astro · Electron · Linux
 
@@ -34,52 +34,7 @@ Exploring the development of a multi-author publishing platform where journalist
 ### MusicTech
 As a music producer, I'm also interested in building music-related digital products, including interactive audio players, beat stores, and other creative music platforms.
 
----
 
-## Tech Stack
-
-**Frontend & Development**
-- Rust
-- Astro
-- JavaScript
-- TypeScript
-- Next.js
-- React
-- Python
-- Tailwind CSS
-
-**Backend & Database**
-- Supabase
-- PostgreSQL
-- Supabase Auth
-- Row Level Security (RLS)
-
-**Infrastructure & Deployment**
-- Cloudflare
-- Vercel
-- Netlify
-- Linux
-
-**Tools & Workflow**
-- Opencode
-- Antigravity
-- Git & GitHub
-- VS Code
-- Cline
-- OpenCode
-- Deepsek Harness
-- Hermes Agent
-- Wordpress
-- Cubase
-- FL Studio 
-- CorelDraw
-- Photoshop
-
----
-
-
-
----
 
 ##  Let's Connect
 
