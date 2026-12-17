@@ -3,7 +3,7 @@
 
 I'm an independent developer from Indonesia, building software and exploring AI technology.
 
-##  My Main Project
+##  My Main Project Kiosy Bot
 
 ### Kiosy — AI Assistant for Everyone
 
