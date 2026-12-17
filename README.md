@@ -21,7 +21,7 @@ Kiosy is an AI assistant designed to help people work, think, and collaborate wi
 
 JavaScript · TypeScript · Rust · Python · Astro · Electron · Linux 
 
-Independent developer from Indonesia, building useful technology through independent research, experimentation, and development
+Independent developer from Indonesia, building useful technology through independent research, experimentation, and development.
 
 
 ###  Kios Pelangi
