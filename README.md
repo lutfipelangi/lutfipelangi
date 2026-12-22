@@ -1,7 +1,7 @@
 # Hi, I'm Maspel
 **Independent Developer · Creator of Kiosy**
 
-I'm an independent developer from Indonesia, building software and exploring AI technology.
+I'm an independent developer from Indonesia, building software and exploring AI technology
 
 ##  My Main Project Kiosy Bot
 
