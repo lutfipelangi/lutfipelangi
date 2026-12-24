@@ -7,7 +7,7 @@ I'm an independent developer from Indonesia, building software and exploring AI 
 
 ### Kiosy — AI Assistant for Everyone
 
-Kiosy is an AI assistant designed to help people work, think, and collaborate with AI agents.
+Kiosy is an AI assistant designed to help people work, think, and collaborate with AI agents
 
 -  Multi-agent AI workspace
 -  Desktop application
