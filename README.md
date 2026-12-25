@@ -25,7 +25,7 @@ Independent developer from Indonesia, building useful technology through indepen
 
 
 ###  Kios Pelangi
-A printing and creative business specializing in wedding invitations, printing services, and wedding souvenirs. 
+A printing and creative business specializing in wedding invitations, printing services, and wedding souvenirs
 Currently working on developing its digital presence and building a website to support business growth.
 
 ### Online Media Portal
